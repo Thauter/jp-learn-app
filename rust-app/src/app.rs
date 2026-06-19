@@ -54,8 +54,8 @@ thread_local! {
     static QUIZ_ORDER: RefCell<Vec<usize>> = RefCell::new(Vec::new());
     static QUIZ_REVEALED: RefCell<bool> = RefCell::new(false);
     static VIEWER_VOCAB: RefCell<Option<Vocab>> = RefCell::new(None);
-    static ACTIVE_CAT: RefCell<String> = RefCell::new(String::new());
-    static STATUS_FILTER: RefCell<String> = RefCell::new(String::new());
+    static ACTIVE_CAT: RefCell<String> = RefCell::new("全部".to_string());
+    static STATUS_FILTER: RefCell<String> = RefCell::new("全部".to_string());
     static DAILY: RefCell<Vec<Vocab>> = RefCell::new(Vec::new());
     static VOCAB_QUIZ_IDX: RefCell<usize> = RefCell::new(0);
     static VOCAB_QUIZ_TARGET: RefCell<Option<(String, Vec<String>, String)>> = RefCell::new(None);
@@ -1692,8 +1692,8 @@ fn render_mock(parent: &Element) {
         return;
     }
 
-    if !m.running && m.idx >= m.total {
-        // finished — show results
+    if !m.running {
+        // finished (either completed all questions, hit 0 time, or submitted early) — show results
         render_mock_results(parent, &m);
         return;
     }
