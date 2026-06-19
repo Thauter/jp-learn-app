@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "title": "い形い",
+    "kana": "かった",
+    "level": "N3"
+  },
+  {
+    "id": 2,
+    "title": "な形だ",
+    "kana": "だった",
+    "level": "N3"
+  },
+  {
+    "id": 3,
+    "title": "名詞だ",
+    "kana": "だった",
+    "level": "N3"
+  },
+  {
+    "id": 4,
+    "title": "一方",
+    "kana": "で",
+    "level": "N3"
+  },
+  {
+    "id": 5,
+    "title": "上に",
+    "kana": "うえに",
+    "level": "N3"
+  },
+  {
+    "id": 6,
+    "title": "がかり",
+    "kana": "で",
+    "level": "N3"
+  },
+  {
+    "id": 7,
+    "title": "ことに",
+    "kana": "は",
+    "level": "N3"
+  },
+  {
+    "id": 8,
+    "title": "ります",
+    "kana": "まいります",
+    "level": "N3"
+  }
+]
