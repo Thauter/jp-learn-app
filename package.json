@@ -1,0 +1,16 @@
+{
+  "name": "jlpt-n4-grammar-app",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "lint": "eslint src --ext .js"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "vite": "^5.4.0",
+    "eslint": "^8.57.0"
+  }
+}
