@@ -23,6 +23,12 @@ impl Default for Progress {
             theme: "light".into(),
             fontsize: "md".into(),
             show_furigana: true,
+            srs_algo: "fsrs".into(),
+            srs_state: Default::default(),
+            target_level: "N2".into(),
+            exam_date: String::new(),
+            streak: 0,
+            last_review_day: 0,
         }
     }
 }

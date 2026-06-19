@@ -4,6 +4,7 @@ use wasm_bindgen::prelude::*;
 mod app;
 mod data_loader;
 mod speech;
+mod srs;
 mod storage;
 mod types;
 
