@@ -1,5 +1,13 @@
-node_modules/
+# Build artifacts
+rust-app/dist/
+rust-app/target/
+rust-app/node_modules/
 dist/
-.env
-*.local
-.DS_Store
+node_modules/
+*.wasm
+*.map
+
+# Test artifacts
+.playwright-mcp/
+jlpt-*.png
+agent-tools/

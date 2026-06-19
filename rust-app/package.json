@@ -1,0 +1,13 @@
+{
+  "name": "jlpt-n4-rust-app",
+  "version": "0.1.0",
+  "private": true,
+  "description": "JLPT N4 interactive study web app — pure Rust + Leptos-style imperative DOM, compiled to WebAssembly.",
+  "scripts": {
+    "build": "trunk build --release",
+    "dev": "trunk serve",
+    "serve": "python serve.py 1420",
+    "build:dist": "trunk build --release && node -e \"const fs=require('fs');const path=require('path');const src=path.join('public','data');const dst=path.join('dist','data');fs.mkdirSync(dst,{recursive:true});for(const f of fs.readdirSync(src)) fs.copyFileSync(path.join(src,f),path.join(dst,f));const cssSrc=path.join('styles');const cssDst=path.join('dist','styles');fs.mkdirSync(cssDst,{recursive:true});for(const f of fs.readdirSync(cssSrc)) fs.copyFileSync(path.join(cssSrc,f),path.join(cssDst,f));console.log('copied public/data and styles into dist/');\"",
+    "extract": "node extract_data.mjs"
+  }
+}
